@@ -1,0 +1,135 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Announcements
+{% endblock %}
+
+
+{% block content %}
+
+<section class="section">
+
+<div class="container">
+
+
+<h1 class="mb-4">
+📢 Announcement Manager
+</h1>
+
+
+<div class="glass-card">
+
+
+<form method="POST">
+
+
+<label class="form-label">
+Announcement Title
+</label>
+
+
+<input
+type="text"
+class="form-control mb-3"
+name="title"
+placeholder="Example: Applications Open"
+required>
+
+
+
+<label class="form-label">
+Announcement Message
+</label>
+
+
+<textarea
+class="form-control mb-3"
+name="content"
+rows="5"
+placeholder="Write your announcement..."
+required></textarea>
+
+
+
+<button
+type="submit"
+class="btn btn-server">
+
+Publish Announcement
+
+</button>
+
+
+</form>
+
+
+</div>
+
+
+
+<h2 class="mt-5">
+Previous Announcements
+</h2>
+
+
+{% if announcements %}
+
+
+{% for announcement in announcements %}
+
+
+<div class="glass-card mt-3">
+
+
+<h3>
+{{ announcement.title }}
+</h3>
+
+
+<p>
+{{ announcement.content }}
+</p>
+
+
+<hr>
+
+
+<small>
+
+Posted by:
+{{ announcement.author }}
+
+<br>
+
+{{ announcement.created }}
+
+</small>
+
+
+</div>
+
+
+{% endfor %}
+
+
+{% else %}
+
+
+<div class="glass-card mt-3">
+
+<p>
+No announcements yet.
+</p>
+
+</div>
+
+
+{% endif %}
+
+
+</div>
+
+</section>
+
+
+{% endblock %}

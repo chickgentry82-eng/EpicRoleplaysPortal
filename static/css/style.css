@@ -1,0 +1,366 @@
+/* ===========================
+   Epic Roleplays Theme
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111827;
+    color:#fff;
+    line-height:1.6;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#1b1436;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 12px rgba(0,0,0,.35);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#a855f7;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.25s;
+    font-weight:600;
+}
+
+.nav-links a:hover{
+    color:#a855f7;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:90px 20px;
+    background:linear-gradient(135deg,#2e1065,#111827);
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#d1d5db;
+    font-size:18px;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 26px;
+    background:#9333ea;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.25s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#7e22ce;
+    transform:translateY(-2px);
+}
+
+/* Sections */
+
+.section{
+    padding:70px 8%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:35px;
+    color:#c084fc;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1f2937;
+    border-radius:14px;
+    padding:25px;
+    transition:.25s;
+    border:1px solid #374151;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#9333ea;
+}
+
+.card h3{
+    margin-bottom:12px;
+    color:#c084fc;
+}
+
+/* Forms */
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    margin:10px 0;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#1f2937;
+    color:white;
+}
+
+textarea{
+    resize:vertical;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#9333ea;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#7e22ce;
+}
+
+/* Tables */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #374151;
+}
+
+th{
+    background:#2e1065;
+}
+
+/* Alerts */
+
+.success{
+    background:#14532d;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.error{
+    background:#7f1d1d;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:35px;
+    background:#1b1436;
+    margin-top:50px;
+    color:#9ca3af;
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    gap:15px;
+}
+
+.nav-links{
+    flex-direction:column;
+    text-align:center;
+    width:100%;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.section{
+    padding:50px 20px;
+}
+
+.btn{
+    width:100%;
+    display:block;
+}
+
+.card h1{
+    font-size:48px;
+    color:#a855f7;
+    margin-bottom:10px;
+}
+
+.card{
+    text-align:center;
+}
+
+.menu-btn{
+
+    position: fixed;
+
+    top: 15px;
+
+    left: 15px;
+
+    font-size: 28px;
+
+    background: none;
+
+    border: none;
+
+    cursor: pointer;
+
+    z-index: 1000;
+
+}
+
+
+
+#navbar{
+
+    position: fixed;
+
+    top: 0;
+
+    left: -250px;
+
+    width: 220px;
+
+    height: 100%;
+
+    background: #111;
+
+    padding-top: 70px;
+
+    transition: 0.3s;
+
+}
+
+
+
+#navbar.open{
+
+    left: 0;
+
+}
+
+
+
+#navbar a{
+
+    display: block;
+
+    padding: 15px;
+
+    color: white;
+
+    text-decoration: none;
+
+}
+
+
+
+#navbar a:hover{
+
+    background: #333;
+
+}
+
+.staff-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+}
+
+
+
+.staff-avatar{
+
+width:80px;
+
+height:80px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+}
+
+
+
+.staff-card{
+
+text-align:center;
+
+padding:20px;
+
+}
+
+}

@@ -1,0 +1,84 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+
+<div class="container">
+
+
+<h1>
+📋 Application Review
+</h1>
+
+
+
+{% for app in applications %}
+
+
+<div class="glass-card">
+
+
+<h3>
+{{ app.application_type }}
+</h3>
+
+
+<p>
+Roblox:
+{{ app.roblox }}
+</p>
+
+
+<p>
+Discord:
+{{ app.discord }}
+</p>
+
+
+<p>
+Department:
+{{ app.department }}
+</p>
+
+
+<p>
+Position:
+{{ app.position }}
+</p>
+
+
+<p>
+Status:
+{{ app.status }}
+</p>
+
+
+
+<a class="btn btn-success"
+href="/admin/application/{{app.id}}/approve">
+
+Approve
+
+</a>
+
+
+
+<a class="btn btn-danger"
+href="/admin/application/{{app.id}}/deny">
+
+Deny
+
+</a>
+
+
+</div>
+
+
+{% endfor %}
+
+
+
+</div>
+
+
+{% endblock %}

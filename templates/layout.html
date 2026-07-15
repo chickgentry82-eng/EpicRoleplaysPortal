@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>{% block title %}Epic Roleplays{% endblock %}</title>
+
+<!-- Bootstrap -->
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+rel="stylesheet">
+
+<!-- Google Font -->
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark shadow">
+
+<div class="container-fluid">
+
+<a class="navbar-brand fw-bold fs-3"
+
+href="/">
+
+🚔 Epic Roleplays
+
+</a>
+
+<button
+
+class="navbar-toggler"
+
+type="button"
+
+data-bs-toggle="collapse"
+
+data-bs-target="#nav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+
+id="nav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+
+<a class="nav-link"
+
+href="/">
+
+Home
+
+</a>
+
+</li>
+
+<li>
+
+<a class="nav-link"
+
+href="/departments">
+
+Departments
+
+</a>
+
+</li>
+
+<li>
+
+<a class="nav-link"
+
+href="/apply">
+
+Applications
+
+</a>
+
+</li>
+
+
+<li>
+
+<a class="nav-link"
+
+href="/rules">
+
+Rules
+
+</a>
+
+</li>
+
+<li>
+
+<a class="nav-link"
+
+href="/login">
+
+Admin
+
+</a>
+
+</li>
+
+</ul>
+
+<a
+
+class="btn btn-discord ms-3"
+
+href="{{ discord }}"
+
+target="_blank">
+
+<i class="bi bi-discord"></i>
+
+Discord
+
+</a>
+
+<a
+
+class="btn btn-server ms-2"
+
+href="{{ server }}"
+
+target="_blank">
+
+🎮 Join Server
+
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- LIVE STATUS BAR -->
+
+<div class="status-bar">
+
+<div>
+
+<span class="dot"></span>
+
+Website Online
+
+</div>
+
+<div>
+
+<span class="dot"></span>
+
+Applications Open
+
+</div>
+
+<div>
+
+<span class="dot"></span>
+
+Discord Connected
+
+</div>
+
+<div>
+
+<span class="dot"></span>
+
+Systems Operational
+
+</div>
+
+</div>
+
+{% block content %}
+
+{% endblock %}
+
+<footer>
+
+<div class="container text-center">
+
+<h3>
+
+Epic Roleplays
+
+</h3>
+
+<p>
+
+Professional ER:LC Community
+
+</p>
+
+<p>
+
+© 2026 Epic Roleplays
+
+</p>
+
+</div>
+
+</footer>
+
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script
+src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+
+</html>
